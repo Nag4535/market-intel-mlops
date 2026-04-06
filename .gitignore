@@ -2,3 +2,8 @@
 venv/
 models/
 __pycache__/
+mlartifacts/
+mlruns/
+models/
+*.pth
+*.safetensors
