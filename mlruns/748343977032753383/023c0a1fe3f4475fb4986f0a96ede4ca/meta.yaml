@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/748343977032753383/023c0a1fe3f4475fb4986f0a96ede4ca/artifacts
+end_time: 1775433746039
+entry_point_name: ''
+experiment_id: '748343977032753383'
+lifecycle_stage: active
+run_id: 023c0a1fe3f4475fb4986f0a96ede4ca
+run_name: finbert-20260405-190014
+run_uuid: 023c0a1fe3f4475fb4986f0a96ede4ca
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1775433614184
+status: 3
+tags: []
+user_id: nagarajulureddynalla

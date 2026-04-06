@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/563033738194794665/b071d77cf51a4942a44b7d7483c0edbc/artifacts
+end_time: 1775434800456
+entry_point_name: ''
+experiment_id: '563033738194794665'
+lifecycle_stage: active
+run_id: b071d77cf51a4942a44b7d7483c0edbc
+run_name: drift-20260405
+run_uuid: b071d77cf51a4942a44b7d7483c0edbc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1775434800405
+status: 3
+tags: []
+user_id: nagarajulureddynalla
